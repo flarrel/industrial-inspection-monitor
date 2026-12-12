@@ -39,7 +39,7 @@ def page(title, active, body):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title} · Industrial Inspection Monitor</title><style>{STYLE}</style></head>
 <body><main><header><h1>Industrial Inspection Monitor</h1>
-<p>Review held-out production images and historical turbine forecasts.</p>
+<p>Review surface defect scores and compare turbine energy forecasts with recorded measurements.</p>
 <nav aria-label="Workflows">{nav}</nav></header>{body}</main></body></html>"""
 
 

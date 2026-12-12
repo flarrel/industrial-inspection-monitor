@@ -1,6 +1,6 @@
 # Industrial Inspection Monitor
 
-Review surface defects on manufactured parts and next-record energy yield at a gas turbine. The local app replays held-out predictions for quality technicians and plant operators. Each record shows the model output beside the measured value or annotated label.
+Industrial Inspection Monitor is a local app for reviewing surface defects on manufactured parts and energy-yield forecasts for a gas turbine. Surface inspection shows each part image with its defect score, review threshold, and recorded label. Turbine forecast plots predicted and measured energy yield in MWh alongside the last recorded value. Both views use model results from historical data held out of training.
 
 ## Run locally
 
